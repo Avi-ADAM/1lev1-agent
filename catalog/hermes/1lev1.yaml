@@ -1,0 +1,20 @@
+# Entry for NousResearch/hermes-agent -> plugin-catalog/1lev1.yaml
+# `sha` pins the commit that holds plugins/1lev1 (0.2.0). On a skill update, push,
+# then bump `sha` and `version` together in a new catalog PR.
+name: 1lev1
+title: 1lev1
+repo: https://github.com/Avi-ADAM/1lev1-agent
+sha: 96afe85f8d11bb14df234ce6a950feecabfb783e
+subdir: plugins/1lev1
+description: Run 1lev1.com partnerships from your agent - a briefing of what waits for you, mission timers, tasks and the rikma's shop, every act on another member left to their consent.
+maintainer: Avi-ADAM
+tier: community
+category: tools
+version: "0.2.0"
+docs_url: https://1lev1.com/mcp
+platforms: []
+capabilities:
+  provides_tools: []
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []
