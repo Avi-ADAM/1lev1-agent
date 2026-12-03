@@ -13,8 +13,5 @@ category: tools
 version: "0.2.0"
 docs_url: https://1lev1.com/mcp
 platforms: []
-capabilities:
-  provides_tools: []
-  provides_hooks: []
-  provides_middleware: []
-  requires_env: []
+known_issues: ["The package is the skill only. Connect the 1lev1 MCP server with a mcp_servers.1lev1 entry (url https://api.1lev1.com/api/mcp, auth: oauth) and hermes mcp login 1lev1 - see the README."]
+capabilities: {provides_tools: [], provides_hooks: [], provides_middleware: [], requires_env: []}
