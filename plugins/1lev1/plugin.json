@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "1lev1",
+  "version": "0.2.0",
+  "description": "Run your 1lev1.com partnerships (rikmas) from your agent: a briefing of what waits for you, mission timers whose hours become your share, tasks, candidacies, leads and the rikma's shop - with every act that touches another member left to that member's consent.",
+  "author": {
+    "name": "1lev1",
+    "email": "info@1lev1.com",
+    "url": "https://1lev1.com"
+  },
+  "homepage": "https://1lev1.com/mcp",
+  "repository": "https://github.com/Avi-ADAM/1lev1-agent",
+  "license": "MIT",
+  "keywords": ["1lev1", "partnership", "equity", "time-tracking", "missions", "consensus", "e-commerce", "mcp", "hebrew"]
+}

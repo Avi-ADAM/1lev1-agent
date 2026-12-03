@@ -6,7 +6,7 @@ Run your partnerships from the agent you already use.
 People contribute work to a shared venture ("rikma"), the hours they log become
 their documented share of it, and income is split by agreements everyone signs.
 This repo publishes the **skill**: the standing instructions that teach your agent
-what a rikma is, how consent works on the platform, and which of the ~20 MCP
+what a rikma is, how consent works on the platform, and which of the ~90 MCP
 tools to reach for. The MCP server gives an agent hands; this gives it judgement.
 
 ## Install (Claude Code)
@@ -37,6 +37,30 @@ authenticates you in the browser and writes the key where your agent reads it.
 
 If you install the skill without connecting, nothing breaks: the skill's first
 instruction is to check, and to offer you the one-line fix.
+
+## Install (Hermes Agent)
+
+```bash
+hermes plugins install 1lev1
+hermes plugins enable 1lev1
+```
+
+Then add the server, with OAuth, to `~/.hermes/config.yaml`, and sign in once:
+
+```yaml
+mcp_servers:
+  1lev1:
+    url: "https://api.1lev1.com/api/mcp"
+    auth: oauth
+```
+
+```bash
+hermes mcp login 1lev1
+```
+
+The package is the same skill as the Claude Code plugin, in Agent Plugins v1
+form (`plugins/1lev1/plugin.json`). Like the Claude plugin it ships no server
+entry, for the same reason. See [`plugins/1lev1/README.md`](plugins/1lev1/README.md).
 
 ## Other MCP clients
 

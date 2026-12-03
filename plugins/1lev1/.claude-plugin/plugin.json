@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "1lev1",
   "displayName": "1lev1",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Connect your agent to 1lev1.com — start a partnership, track mission time, see what is waiting on your approval, and turn repo work into a documented share of what it earns.",
   "author": {
     "name": "1lev1",

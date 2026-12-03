@@ -7,14 +7,14 @@
     "url": "https://1lev1.com"
   },
   "description": "Agent plugins for 1lev1 — the consent-based partnership platform.",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "plugins": [
     {
       "name": "1lev1",
       "displayName": "1lev1",
       "source": "./plugins/1lev1",
       "description": "Run your partnerships from your agent: missions, timers, votes and profit-splits on 1lev1.com.",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "author": {
         "name": "1lev1",
         "email": "info@1lev1.com",
