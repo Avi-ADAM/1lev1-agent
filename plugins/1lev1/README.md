@@ -62,7 +62,7 @@ In Claude Code:
 /plugin install 1lev1@1lev1
 ```
 
-or `npx 1lev1-mcp@2.1.0` (not for Hermes), which signs you in and writes the server,
+or `npx 1lev1-mcp@2.1.1` (not for Hermes), which signs you in and writes the server,
 with your API key, into every agent you have installed. On claude.ai, add a custom connector with the URL
 `https://api.1lev1.com/api/mcp`.
 
