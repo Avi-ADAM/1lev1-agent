@@ -23,7 +23,8 @@ hermes plugins install 1lev1
 hermes plugins enable 1lev1
 ```
 
-That brings the skill. The connection is one block in `~/.hermes/config.yaml`,
+That brings the skill. The connection is one block in the active profile's
+`config.yaml` (`~/.hermes/config.yaml` for the default profile),
 kept out of the package on purpose: a server entry inside the package would sit
 beside the one you sign in with - two servers, one of them unauthenticated, and
 every tool listed twice.
@@ -43,7 +44,7 @@ hermes mcp login 1lev1
 
 and `/reload mcp` in chat. Hermes registers itself with 1lev1's authorization
 server, opens the sign-in page once, and keeps the token in
-`~/.hermes/mcp-tokens/`. No browser (a server, a cron job)? Create an API key at
+that profile's `mcp-tokens/`. No browser (a server, a cron job)? Create an API key at
 1lev1.com -> Settings -> API keys and send it as a header from an environment
 variable instead of `auth: oauth`:
 
@@ -61,8 +62,8 @@ In Claude Code:
 /plugin install 1lev1@1lev1
 ```
 
-or `npx 1lev1-mcp`, which signs you in and writes the server into every agent you
-have installed. On claude.ai, add a custom connector with the URL
+or `npx 1lev1-mcp@2.1.0` (not for Hermes), which signs you in and writes the server,
+with your API key, into every agent you have installed. On claude.ai, add a custom connector with the URL
 `https://api.1lev1.com/api/mcp`.
 
 ## What this package does on your machine

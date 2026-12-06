@@ -45,7 +45,7 @@ None - a new catalog entry.
 ## How to Test
 
 1. `hermes plugins install 1lev1` and `hermes plugins enable 1lev1`; `skills_list` shows `1lev1-platform`.
-2. Add to `~/.hermes/config.yaml`:
+2. Add to the active profile's `config.yaml` (`~/.hermes/config.yaml` for the default profile):
    ```yaml
    mcp_servers:
      1lev1:

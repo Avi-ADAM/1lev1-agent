@@ -22,7 +22,7 @@ tools to reach for. The MCP server gives an agent hands; this gives it judgement
 Then connect your account:
 
 ```bash
-npx 1lev1-mcp
+npx 1lev1-mcp@2.1.0
 ```
 
 Restart the client. That is it.
@@ -31,7 +31,7 @@ Restart the client. That is it.
 
 The plugin deliberately does **not** ship an MCP server entry. A bundled entry
 would need your API key from an environment variable, and it would sit alongside
-the one `npx 1lev1-mcp` writes — two servers, one of them broken, and an agent
+the one `npx 1lev1-mcp@2.1.0` writes — two servers, one of them broken, and an agent
 seeing every tool twice. So there is exactly one connection path: the CLI, which
 authenticates you in the browser and writes the key where your agent reads it.
 
@@ -45,7 +45,9 @@ hermes plugins install 1lev1
 hermes plugins enable 1lev1
 ```
 
-Then add the server, with OAuth, to `~/.hermes/config.yaml`, and sign in once:
+Then add the server, with OAuth, to the active profile's `config.yaml`
+(`~/.hermes/config.yaml` for the default profile), and sign in once. Hermes
+does not use the npx installer:
 
 ```yaml
 mcp_servers:
@@ -64,7 +66,7 @@ entry, for the same reason. See [`plugins/1lev1/README.md`](plugins/1lev1/README
 
 ## Other MCP clients
 
-`npx 1lev1-mcp` also configures Cursor, Windsurf, Cline, Roo Code, Continue,
+`npx 1lev1-mcp@2.1.0` (not for Hermes) also configures Cursor, Windsurf, Cline, Roo Code, Continue,
 Antigravity, VS Code and Claude Desktop, and installs the skill where the client
 reads it. To wire it by hand instead:
 
@@ -80,7 +82,7 @@ reads it. To wire it by hand instead:
 }
 ```
 
-Get the key with `npx 1lev1-mcp`, or from Settings -> API keys on the site.
+Get the key with `npx 1lev1-mcp@2.1.0`, or from Settings -> API keys on the site.
 
 ## What you can then say
 
