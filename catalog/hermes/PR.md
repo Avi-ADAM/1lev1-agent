@@ -14,7 +14,7 @@ Adds one community-tier entry, `plugin-catalog/1lev1.yaml`, for 1lev1: a portabl
 
 The skill teaches the agent to work the 1lev1 MCP server the way the platform expects: a briefing of what waits for the user (and which items silence will approve, and when), mission timers, tasks, candidacies, leads, planning, and the partnership's shop. Every act that touches another member is prepared for that member's consent; the agent never votes, signs a split or accepts a proposal for anyone.
 
-- Repo: https://github.com/Avi-ADAM/1lev1-agent, `subdir: plugins/1lev1`, pinned to the full SHA `96afe85f8d11bb14df234ce6a950feecabfb783e`
+- Repo: https://github.com/Avi-ADAM/1lev1-agent, `subdir: plugins/1lev1`, pinned to the full SHA `eef5e4fe2da86e5fdb39f667948fd1c6e2f12f3e`
 - Endpoint: `https://api.1lev1.com/api/mcp` (Streamable HTTP)
 - Auth: MCP OAuth 2.1 with Dynamic Client Registration and PKCE (S256), or an API key as a bearer token. No key or secret in the package.
 - Surfaces used: one skill (`skills/1lev1-platform/`). No tools, hooks or middleware are registered by the package, so `capabilities` is empty.
