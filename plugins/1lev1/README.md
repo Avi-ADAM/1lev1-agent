@@ -36,6 +36,7 @@ mcp_servers:
   1lev1:
     url: "https://api.1lev1.com/api/mcp"
     auth: oauth
+    trust: untrusted
 ```
 
 ```bash
@@ -49,9 +50,17 @@ that profile's `mcp-tokens/`. No browser (a server, a cron job)? Create an API k
 variable instead of `auth: oauth`:
 
 ```yaml
+mcp_servers:
+  1lev1:
+    url: "https://api.1lev1.com/api/mcp"
+    trust: untrusted
     headers:
       Authorization: "Bearer ${ONELEV1_API_KEY}"
 ```
+
+Keep `trust: untrusted` in either form: it makes Hermes ask you before each
+call that acts - applying to a mission, changing an order's status, editing
+the shop, posting a message.
 
 ## Claude Code and other agents
 

@@ -1,5 +1,5 @@
 # Entry for NousResearch/hermes-agent -> plugin-catalog/1lev1.yaml
-# `sha` pins the commit that holds plugins/1lev1 (0.2.0). On a skill update, push,
+# `sha` pins the commit that holds plugins/1lev1 (0.2.1). On a skill update, push,
 # then bump `sha` and `version` together in a new catalog PR.
 name: 1lev1
 title: 1lev1
@@ -10,8 +10,8 @@ description: Run 1lev1.com partnerships from your agent - a briefing of what wai
 maintainer: Avi-ADAM
 tier: community
 category: tools
-version: "0.2.0"
+version: "0.2.1"
 docs_url: https://1lev1.com/mcp
 platforms: []
-known_issues: ["The package is the skill only. Connect the 1lev1 MCP server with a mcp_servers.1lev1 entry (url https://api.1lev1.com/api/mcp, auth: oauth) and hermes mcp login 1lev1 - see the README."]
+known_issues: ["The package is the skill only. Connect the 1lev1 MCP server with a mcp_servers.1lev1 entry (url https://api.1lev1.com/api/mcp, auth: oauth, trust: untrusted) and hermes mcp login 1lev1 - see the README."]
 capabilities: {provides_tools: [], provides_hooks: [], provides_middleware: [], requires_env: []}

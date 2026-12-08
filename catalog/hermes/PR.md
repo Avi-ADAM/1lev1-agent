@@ -51,6 +51,7 @@ None - a new catalog entry.
      1lev1:
        url: "https://api.1lev1.com/api/mcp"
        auth: oauth
+       trust: untrusted
    ```
    then `hermes mcp login 1lev1` (sign up or in at 1lev1.com) and `/reload mcp`.
 3. Ask "what is waiting for me on 1lev1?" - the agent calls `getMyUpdatesTool`. Without signing in, `getPlatformInfo` answers and any account tool returns 401 with `WWW-Authenticate` pointing at `https://api.1lev1.com/.well-known/oauth-protected-resource`.

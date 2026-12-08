@@ -36,7 +36,7 @@ https://api.1lev1.com/api/mcp/tower
 ```
 
 Sign in with the 1lev1 account (OAuth, the same flow as the main server; in
-Hermes, a second `mcp_servers` entry with `auth: oauth` and
+Hermes, a second `mcp_servers` entry with `auth: oauth`, `trust: untrusted` and
 `hermes mcp login <name>`). An API key narrowed to some rikmas or operations does
 not reach it. Confirm against `tools/list`: the set below is what the server
 lists today.

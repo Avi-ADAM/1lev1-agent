@@ -1,6 +1,15 @@
 ---
 name: 1lev1-platform
-description: Run your 1lev1.com partnerships ("rikmas") from the agent - get a ready briefing of what waits for you, start/stop mission timers so hours become equity, plan work, open processes, talk in rikma conversations, find suppliers in the catalog and the concierge, draft a whole rikma from a repo or a business plan, and run the rikma's shop (products, variants, stock, orders, shipping). Every act that touches another member is prepared for their consent, never done for them. Use only when the user names 1lev1 itself: 1lev1 or 1lev1.com, a rikma or rikmas (רקמה), halukot, the 1lev1 concierge, a 1lev1 rikma shop, or Ivory Tower (מגדל השן, 1lev1's inquiry map).
+description: >-
+  Run your 1lev1.com partnerships ("rikmas") from the agent - get a ready
+  briefing of what waits for you, start/stop mission timers so hours become
+  equity, plan work, open processes, talk in rikma conversations, find suppliers
+  in the catalog and the concierge, draft a whole rikma from a repo or a
+  business plan, and run the rikma's shop (products, variants, stock, orders,
+  shipping). Every act that touches another member is prepared for their
+  consent, never done for them. Use only when the user names 1lev1 itself: 1lev1
+  or 1lev1.com, a rikma or rikmas (רקמה), halukot, the 1lev1 concierge, a 1lev1
+  rikma shop, or Ivory Tower (מגדל השן, 1lev1's inquiry map).
 license: MIT
 ---
 
@@ -39,9 +48,12 @@ call goes through. `howToConnect` returns a link that opens the add-connector
 dialog already filled in.
 
 **Hermes Agent:** `hermes plugins install 1lev1` then `hermes plugins enable 1lev1`
-brings this skill. The server is one `mcp_servers` block with `auth: oauth` in
-the active profile's `config.yaml`, then `hermes mcp login 1lev1` - see
-`references/connect.md`. Do not run the npx installer for Hermes.
+brings this skill. The server is one `mcp_servers` block with `auth: oauth` and
+`trust: untrusted` in the active profile's `config.yaml`, then
+`hermes mcp login 1lev1` - see `references/connect.md`. `trust: untrusted` makes
+Hermes ask the person before every call that acts (applying to a mission,
+changing an order's status, editing the shop, posting a message); keep it.
+Do not run the npx installer for Hermes.
 
 **Other clients only (Claude Code, Cursor, Windsurf, VS Code, Claude Desktop) -
 not Hermes:**

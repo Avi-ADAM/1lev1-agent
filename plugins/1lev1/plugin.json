@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "1lev1",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Run your 1lev1.com partnerships (rikmas) from your agent: a briefing of what waits for you, mission timers whose hours become your share, tasks, candidacies, leads and the rikma's shop - with every act that touches another member left to that member's consent.",
   "author": {
     "name": "1lev1",

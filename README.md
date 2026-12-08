@@ -54,6 +54,7 @@ mcp_servers:
   1lev1:
     url: "https://api.1lev1.com/api/mcp"
     auth: oauth
+    trust: untrusted
 ```
 
 ```bash

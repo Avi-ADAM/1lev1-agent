@@ -56,6 +56,7 @@ mcp_servers:
   1lev1:
     url: "https://api.1lev1.com/api/mcp"
     auth: oauth
+    trust: untrusted
 ```
 
 ```bash
@@ -64,8 +65,11 @@ hermes mcp login 1lev1
 
 Then `/reload mcp` in chat. The tools appear as `mcp_1lev1_<tool>`. Without a
 browser (a server, cron), use an API key instead of OAuth:
-`headers: { Authorization: "Bearer ${ONELEV1_API_KEY}" }`, with the variable set in
-Hermes's environment - never the key itself in the YAML.
+`headers: { Authorization: "Bearer ${ONELEV1_API_KEY}" }` (keep
+`trust: untrusted`), with the variable set in Hermes's environment - never the
+key itself in the YAML. `trust: untrusted` makes Hermes ask the person before
+each call that acts (a mission application, an order-status change, a shop
+edit, a message); never remove it to save them the prompt.
 
 ## Key facts
 
